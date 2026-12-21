@@ -1,3 +1,5 @@
+Integrantes: Choez, Vargas, Santillán, Olivo, López, Acosta.
+
 PedidoFácil
 
 Sistema de gestión de pedidos y entregas para restaurantes
