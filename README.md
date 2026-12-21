@@ -1,2 +1,2 @@
-# Pedido-F-cil-
+# Pedido-Facil-
 Sistema de gestión de pedidos y entregas para restaurantes.
