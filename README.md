@@ -37,3 +37,6 @@ Requerimientos no funcionales
 3. Diagrama de flujo de la aplicación
 
 El siguiente diagrama representa el flujo que seguirá la aplicación PedidoFácil para gestionar clientes, restaurantes, repartidores y pedidos, permitiendo registrar, consultar y actualizar la información correspondiente.
+
+<img width="1179" height="1642" alt="image" src="https://github.com/user-attachments/assets/ef50766a-8880-4df7-9fab-02ffd7a3c472" />
+
